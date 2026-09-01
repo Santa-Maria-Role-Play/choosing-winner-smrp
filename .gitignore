@@ -1,3 +1,7 @@
 data/
 .env
 winners_with_telegram.json
+tickets.xlsx
+tickets_export.xlsx
+__pycache__/
+export_excel.py
