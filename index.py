@@ -227,47 +227,56 @@ def _msk_now_iso() -> str:
 
 def build_prize_slots() -> list[PrizeSlot]:
     slots: list[PrizeSlot] = []
+    # Category A
     slots += [
-        PrizeSlot(1, "A", "ПК ARDOR GAMING RAGE H386"),
+        PrizeSlot(1, "A", "ПК OSiO CyberLine"),
         PrizeSlot(2, "A", "Steam Deck"),
-        PrizeSlot(3, "A", "PlayStation 5"),
-        PrizeSlot(4, "B", "Видеокарта ASUS GeForce RTX 5060 Dual OC Edition"),
+        PrizeSlot(3, "A", "Видеокарта MSI RTX 5060 Ti 8 ГБ RTL"),
     ]
-    for p in range(5, 8):
-        slots.append(PrizeSlot(p, "B", 'Монитор MSI MAG 275QF E21 (27")'))
-    for p in range(8, 11):
-        slots.append(PrizeSlot(p, "B", "Игровое кресло FLOKY Asgard"))
 
-    for p in range(11, 16):
-        slots.append(PrizeSlot(p, "C", "Игровая клавиатура Red Square Alumix TKL SE G3ms"))
-    for p in range(16, 21):
-        slots.append(PrizeSlot(p, "C", "Беспроводная игровая мышь"))
+    # Category B
+    for p in range(4, 9):
+        slots.append(PrizeSlot(p, "B", "Игровой монитор Xiaomi Redmi G27"))
+    for p in range(9, 15):
+        slots.append(PrizeSlot(p, "B", "Компьютерный стол игровой для ПК с регулировкой высоты"))
+    for p in range(15, 21):
+        slots.append(PrizeSlot(p, "B", "Кресло компьютерное игровое геймерское Diablo"))
+
+    # Category C
     for p in range(21, 31):
-        slots.append(PrizeSlot(p, "C", "Игровые наушники с микрофоном"))
-    for p in range(31, 51):
-        slots.append(PrizeSlot(p, "C", "Коврик для мыши XXL"))
+        slots.append(PrizeSlot(p, "C", "Клавиатура механическая игровая с подсветкой"))
+    for p in range(31, 41):
+        slots.append(PrizeSlot(p, "C", "Игровая беспроводная мышь с док-станцией"))
+    for p in range(41, 51):
+        slots.append(PrizeSlot(p, "C", "Игровые наушники беспроводные"))
+    for p in range(51, 71):
+        slots.append(PrizeSlot(p, "C", "Большой игровой коврик для мышки"))
 
-    for p in range(51, 61):
-        slots.append(PrizeSlot(p, "D", "Angelholm Aghera"))
-    for p in range(61, 91):
-        slots.append(PrizeSlot(p, "D", "Pfister 911 GTS"))
-    for p in range(91, 121):
-        slots.append(PrizeSlot(p, "D", "Enus Mulliner Batur"))
-    for p in range(121, 151):
-        slots.append(PrizeSlot(p, "D", "Pfister 918S"))
+    # Category D
+    for p in range(71, 81):
+        slots.append(PrizeSlot(p, "D", "Överflöd Gemera"))
+    for p in range(81, 101):
+        slots.append(PrizeSlot(p, "D", "Karin Tundra"))
+    for p in range(101, 131):
+        slots.append(PrizeSlot(p, "D", "Übermacht M5 G90"))
 
-    for p in range(151, 156):
+    # Category E
+    for p in range(131, 136):
         slots.append(PrizeSlot(p, "E", "50 000 SM Coins"))
-    for p in range(156, 166):
+    for p in range(136, 146):
         slots.append(PrizeSlot(p, "E", "30 000 SM Coins"))
-    for p in range(166, 181):
-        slots.append(PrizeSlot(p, "E", "25 000 SM Coins"))
-    for p in range(181, 211):
+    for p in range(146, 161):
         slots.append(PrizeSlot(p, "E", "20 000 SM Coins"))
-    for p in range(211, 251):
+    for p in range(161, 181):
+        slots.append(PrizeSlot(p, "E", "15 000 SM Coins"))
+    for p in range(181, 206):
         slots.append(PrizeSlot(p, "E", "10 000 SM Coins"))
-    for p in range(251, 301):
+    for p in range(206, 251):
         slots.append(PrizeSlot(p, "E", "5 000 SM Coins"))
+
+    # Category N
+    for p in range(251, 301):
+        slots.append(PrizeSlot(p, "N", "Santa Maria Premium Platinum 30 дн."))
 
     slots.sort(key=lambda s: s.place)
     return slots
