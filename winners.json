@@ -1,733 +1,1302 @@
 {
-  "generatedAt": "2026-09-01T16:39:40.155975+00:00",
+  "generatedAt": "2026-12-10T14:46:26.176564+00:00",
   "seed": 42,
   "skippedPrizeCategories": [
     "A"
   ],
   "stats": {
-    "ticketsTotal": 14464,
-    "usersWithTickets": 1079,
-    "eligibleUsers": 1029,
-    "eligibleTickets": 13533,
-    "skippedNoTelegram": 6,
-    "skippedAdmin": 27,
-    "skippedActiveBan": 17,
-    "skippedNotSubscribed": 14,
-    "winnersCount": 297,
-    "ticketsRemainingAfterDraw": 13078
+    "ticketsTotal": 24059,
+    "usersWithTickets": 1119,
+    "eligibleUsers": 1059,
+    "eligibleTickets": 22616,
+    "skippedNoTelegram": 5,
+    "skippedAdmin": 23,
+    "skippedActiveBan": 32,
+    "skippedNotSubscribed": 48,
+    "winnersCount": 497,
+    "ticketsRemainingAfterDraw": 21147
   },
   "skipped": {
     "noTelegram_staticIds": [
-      16744,
-      17210,
-      17702,
-      17897,
-      18009,
-      18012
+      8958,
+      11185,
+      21244,
+      21450,
+      22706,
+      24233,
+      24737
     ],
     "activeBan_staticIds": [
-      1156,
-      2474,
-      6484,
+      3370,
+      3388,
+      3390,
+      3955,
+      4007,
+      4724,
+      4990,
+      5034,
+      5164,
+      5589,
+      6553,
+      6979,
+      7041,
+      7945,
+      8027,
+      8033,
       8288,
-      8573,
-      10086,
-      10836,
-      12310,
-      12659,
-      12872,
-      13167,
-      13777,
-      15172,
+      9877,
+      9960,
+      10244,
+      10381,
+      10968,
+      12398,
+      12972,
+      13500,
+      13920,
+      14065,
+      14592,
+      15770,
       15909,
-      17232,
-      17288,
-      17554,
-      17626,
-      17636,
-      17733,
-      18154,
-      18219,
-      18514,
-      19180
+      15914,
+      15936,
+      17166,
+      17423,
+      17495,
+      17527,
+      17596,
+      17757,
+      18331,
+      18493,
+      19440,
+      19607,
+      20254,
+      20445,
+      20601,
+      20709,
+      20980,
+      21006,
+      21100,
+      21234,
+      21693,
+      22001,
+      22056,
+      22248,
+      23239,
+      23257,
+      23313,
+      23339,
+      23342,
+      23407,
+      23595,
+      24498,
+      24837,
+      24850
     ]
   },
   "winners": [
     {
       "place": 4,
       "category": "B",
-      "prize": "Игровой монитор Xiaomi Redmi G27",
-      "ticketId": 509,
+      "prize": "Видеокарта Gigabyte RTX 5060 8 ГБ RTL",
+      "ticketId": 7809,
       "staticID": [
-        12511,
-        17001,
-        17935
+        18555,
+        17851,
+        17205
       ]
     },
     {
       "place": 5,
       "category": "B",
-      "prize": "Игровой монитор Xiaomi Redmi G27",
-      "ticketId": 6970,
+      "prize": "Видеокарта Gigabyte RTX 5060 8 ГБ RTL",
+      "ticketId": 13758,
       "staticID": [
-        13920,
-        17596
+        24178,
+        8765,
+        23533
       ]
     },
     {
       "place": 6,
       "category": "B",
-      "prize": "Игровой монитор Xiaomi Redmi G27",
-      "ticketId": 565,
+      "prize": "Видеокарта Gigabyte RTX 5060 8 ГБ RTL",
+      "ticketId": 14801,
       "staticID": [
-        6693,
-        6949,
-        7952
+        22604
       ]
     },
     {
       "place": 7,
       "category": "B",
-      "prize": "Игровой монитор Xiaomi Redmi G27",
-      "ticketId": 10777,
+      "prize": "Видеокарта Gigabyte RTX 5060 8 ГБ RTL",
+      "ticketId": 3861,
       "staticID": [
-        19311
+        6816
       ]
     },
     {
       "place": 8,
       "category": "B",
-      "prize": "Игровой монитор Xiaomi Redmi G27",
-      "ticketId": 9439,
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 23998,
       "staticID": [
-        19688
+        24463
       ]
     },
     {
       "place": 9,
       "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 1839,
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 19550,
       "staticID": [
-        12132
+        23340,
+        21280
       ]
     },
     {
       "place": 10,
       "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 4808,
-      "staticID": [
-        10676
-      ]
-    },
-    {
-      "place": 11,
-      "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 5860,
-      "staticID": [
-        8657,
-        12751,
-        10248
-      ]
-    },
-    {
-      "place": 12,
-      "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 3569,
-      "staticID": [
-        19152,
-        17672
-      ]
-    },
-    {
-      "place": 13,
-      "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 884,
-      "staticID": [
-        2065,
-        13332
-      ]
-    },
-    {
-      "place": 14,
-      "category": "B",
-      "prize": "Компьютерный стол игровой для ПК с регулировкой высоты",
-      "ticketId": 11254,
-      "staticID": [
-        18370,
-        12216,
-        16248
-      ]
-    },
-    {
-      "place": 15,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 12513,
-      "staticID": [
-        17304
-      ]
-    },
-    {
-      "place": 16,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 13121,
-      "staticID": [
-        18647
-      ]
-    },
-    {
-      "place": 17,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 8689,
-      "staticID": [
-        8414
-      ]
-    },
-    {
-      "place": 18,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 14075,
-      "staticID": [
-        19423
-      ]
-    },
-    {
-      "place": 19,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 13991,
-      "staticID": [
-        14748,
-        18703
-      ]
-    },
-    {
-      "place": 20,
-      "category": "B",
-      "prize": "Кресло компьютерное игровое геймерское Diablo",
-      "ticketId": 11148,
-      "staticID": [
-        9244,
-        11017
-      ]
-    },
-    {
-      "place": 21,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 9681,
-      "staticID": [
-        9384,
-        9328
-      ]
-    },
-    {
-      "place": 22,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 10882,
-      "staticID": [
-        19984,
-        852
-      ]
-    },
-    {
-      "place": 23,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 6949,
-      "staticID": [
-        18842
-      ]
-    },
-    {
-      "place": 24,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 8504,
-      "staticID": [
-        18491
-      ]
-    },
-    {
-      "place": 25,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 51,
-      "staticID": [
-        2065,
-        13332
-      ]
-    },
-    {
-      "place": 26,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 10246,
-      "staticID": [
-        884,
-        883
-      ]
-    },
-    {
-      "place": 27,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 6372,
-      "staticID": [
-        18075
-      ]
-    },
-    {
-      "place": 28,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 3417,
-      "staticID": [
-        1032,
-        3499,
-        424
-      ]
-    },
-    {
-      "place": 29,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 8600,
-      "staticID": [
-        10116,
-        10765
-      ]
-    },
-    {
-      "place": 30,
-      "category": "C",
-      "prize": "Клавиатура механическая игровая с подсветкой",
-      "ticketId": 5250,
-      "staticID": [
-        16153,
-        14249,
-        18411
-      ]
-    },
-    {
-      "place": 31,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 11960,
-      "staticID": [
-        14740
-      ]
-    },
-    {
-      "place": 32,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 11903,
-      "staticID": [
-        10239
-      ]
-    },
-    {
-      "place": 33,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 8515,
-      "staticID": [
-        15182
-      ]
-    },
-    {
-      "place": 34,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 5638,
-      "staticID": [
-        17757,
-        10244
-      ]
-    },
-    {
-      "place": 35,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 4248,
-      "staticID": [
-        12868,
-        8929,
-        9172
-      ]
-    },
-    {
-      "place": 36,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 821,
-      "staticID": [
-        1950,
-        3201
-      ]
-    },
-    {
-      "place": 37,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 12263,
-      "staticID": [
-        19496,
-        11564
-      ]
-    },
-    {
-      "place": 38,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 2146,
-      "staticID": [
-        12856,
-        17446
-      ]
-    },
-    {
-      "place": 39,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 3278,
-      "staticID": [
-        6805,
-        6529,
-        5696
-      ]
-    },
-    {
-      "place": 40,
-      "category": "C",
-      "prize": "Игровая беспроводная мышь с док-станцией",
-      "ticketId": 12278,
-      "staticID": [
-        16689,
-        20300
-      ]
-    },
-    {
-      "place": 41,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 10467,
-      "staticID": [
-        16878
-      ]
-    },
-    {
-      "place": 42,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 2370,
-      "staticID": [
-        6693,
-        6949,
-        7952
-      ]
-    },
-    {
-      "place": 43,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 5391,
-      "staticID": [
-        18552
-      ]
-    },
-    {
-      "place": 44,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 6667,
-      "staticID": [
-        15095,
-        1546,
-        1984
-      ]
-    },
-    {
-      "place": 45,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 6431,
-      "staticID": [
-        11572,
-        12240
-      ]
-    },
-    {
-      "place": 46,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 11706,
-      "staticID": [
-        14046
-      ]
-    },
-    {
-      "place": 47,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 3543,
-      "staticID": [
-        10285
-      ]
-    },
-    {
-      "place": 48,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 11467,
-      "staticID": [
-        20291
-      ]
-    },
-    {
-      "place": 49,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 3854,
-      "staticID": [
-        18332,
-        17506
-      ]
-    },
-    {
-      "place": 50,
-      "category": "C",
-      "prize": "Игровые наушники беспроводные",
-      "ticketId": 3843,
-      "staticID": [
-        13281,
-        5812
-      ]
-    },
-    {
-      "place": 51,
-      "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 9985,
-      "staticID": [
-        15387
-      ]
-    },
-    {
-      "place": 52,
-      "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 581,
-      "staticID": [
-        15818,
-        18775
-      ]
-    },
-    {
-      "place": 53,
-      "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 762,
-      "staticID": [
-        4666,
-        894,
-        1137
-      ]
-    },
-    {
-      "place": 54,
-      "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 13739,
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 18605,
       "staticID": [
         17214
       ]
     },
     {
+      "place": 11,
+      "category": "B",
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 8958,
+      "staticID": [
+        6656
+      ]
+    },
+    {
+      "place": 12,
+      "category": "B",
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 14510,
+      "staticID": [
+        13782,
+        15419,
+        15448
+      ]
+    },
+    {
+      "place": 13,
+      "category": "B",
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 11391,
+      "staticID": [
+        14761,
+        14689,
+        13783
+      ]
+    },
+    {
+      "place": 14,
+      "category": "B",
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 3934,
+      "staticID": [
+        21738
+      ]
+    },
+    {
+      "place": 15,
+      "category": "B",
+      "prize": "Xiaomi Игровой монитор Redmi X27G",
+      "ticketId": 4610,
+      "staticID": [
+        8222
+      ]
+    },
+    {
+      "place": 16,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 19238,
+      "staticID": [
+        24442,
+        24497,
+        23660
+      ]
+    },
+    {
+      "place": 17,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 13640,
+      "staticID": [
+        20930,
+        19400,
+        19174
+      ]
+    },
+    {
+      "place": 18,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 19022,
+      "staticID": [
+        12432
+      ]
+    },
+    {
+      "place": 19,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 13311,
+      "staticID": [
+        15188,
+        13163
+      ]
+    },
+    {
+      "place": 20,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 23283,
+      "staticID": [
+        23121,
+        23103
+      ]
+    },
+    {
+      "place": 21,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 17564,
+      "staticID": [
+        4398,
+        2157
+      ]
+    },
+    {
+      "place": 22,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 4304,
+      "staticID": [
+        22779,
+        19182
+      ]
+    },
+    {
+      "place": 23,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 18689,
+      "staticID": [
+        24488,
+        3820
+      ]
+    },
+    {
+      "place": 24,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 13411,
+      "staticID": [
+        14831,
+        2184
+      ]
+    },
+    {
+      "place": 25,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 2965,
+      "staticID": [
+        21721
+      ]
+    },
+    {
+      "place": 26,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 20512,
+      "staticID": [
+        12751,
+        10248,
+        8657
+      ]
+    },
+    {
+      "place": 27,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 14073,
+      "staticID": [
+        12079,
+        20210
+      ]
+    },
+    {
+      "place": 28,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 11193,
+      "staticID": [
+        9172,
+        12868,
+        8929
+      ]
+    },
+    {
+      "place": 29,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 23153,
+      "staticID": [
+        16784
+      ]
+    },
+    {
+      "place": 30,
+      "category": "B",
+      "prize": "BRIMIACO Стол игровой компьютерный 120х60х73 черный, RGB-подсветка",
+      "ticketId": 22363,
+      "staticID": [
+        22456
+      ]
+    },
+    {
+      "place": 31,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 86,
+      "staticID": [
+        2273
+      ]
+    },
+    {
+      "place": 32,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 17239,
+      "staticID": [
+        6529,
+        6805,
+        5696
+      ]
+    },
+    {
+      "place": 33,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 1736,
+      "staticID": [
+        14964,
+        21111
+      ]
+    },
+    {
+      "place": 34,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 10577,
+      "staticID": [
+        15584
+      ]
+    },
+    {
+      "place": 35,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 9876,
+      "staticID": [
+        13208,
+        13207,
+        13008
+      ]
+    },
+    {
+      "place": 36,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 14351,
+      "staticID": [
+        21320,
+        21163
+      ]
+    },
+    {
+      "place": 37,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 5755,
+      "staticID": [
+        726,
+        7819
+      ]
+    },
+    {
+      "place": 38,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 21447,
+      "staticID": [
+        12171,
+        11216,
+        10767
+      ]
+    },
+    {
+      "place": 39,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 18578,
+      "staticID": [
+        6949,
+        7952,
+        6693
+      ]
+    },
+    {
+      "place": 40,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 12496,
+      "staticID": [
+        23070
+      ]
+    },
+    {
+      "place": 41,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 13079,
+      "staticID": [
+        12845,
+        23556,
+        12328
+      ]
+    },
+    {
+      "place": 42,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 15069,
+      "staticID": [
+        8124,
+        3871
+      ]
+    },
+    {
+      "place": 43,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 23556,
+      "staticID": [
+        22998,
+        12327
+      ]
+    },
+    {
+      "place": 44,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 3784,
+      "staticID": [
+        16235
+      ]
+    },
+    {
+      "place": 45,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 1626,
+      "staticID": [
+        15729
+      ]
+    },
+    {
+      "place": 46,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 9254,
+      "staticID": [
+        19120,
+        12424,
+        8988
+      ]
+    },
+    {
+      "place": 47,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 22110,
+      "staticID": [
+        23294,
+        22695
+      ]
+    },
+    {
+      "place": 48,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 6508,
+      "staticID": [
+        17446,
+        12856
+      ]
+    },
+    {
+      "place": 49,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 9062,
+      "staticID": [
+        18719
+      ]
+    },
+    {
+      "place": 50,
+      "category": "B",
+      "prize": "URZUS Кресло компьютерное игровое геймерское Diablo",
+      "ticketId": 3810,
+      "staticID": [
+        10239
+      ]
+    },
+    {
+      "place": 51,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 1427,
+      "staticID": [
+        7863,
+        6739,
+        21285
+      ]
+    },
+    {
+      "place": 52,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 9392,
+      "staticID": [
+        21123,
+        21292
+      ]
+    },
+    {
+      "place": 53,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 15419,
+      "staticID": [
+        13458,
+        10536
+      ]
+    },
+    {
+      "place": 54,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 23417,
+      "staticID": [
+        14739,
+        14229
+      ]
+    },
+    {
       "place": 55,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 12717,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 18310,
       "staticID": [
-        13207,
-        13008,
-        13208
+        6930,
+        24604
       ]
     },
     {
       "place": 56,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 14248,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 14819,
       "staticID": [
-        12398,
-        6553
+        22705
       ]
     },
     {
       "place": 57,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 1772,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 21663,
       "staticID": [
-        12132
+        23121,
+        23103
       ]
     },
     {
       "place": 58,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 11323,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 9599,
       "staticID": [
-        12740,
-        14390,
-        9755
+        12845,
+        23556,
+        12328
       ]
     },
     {
       "place": 59,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 7841,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 8061,
       "staticID": [
-        19175
+        6936
       ]
     },
     {
       "place": 60,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 9810,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 2321,
       "staticID": [
-        17026
+        18599
       ]
     },
     {
       "place": 61,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 6973,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 9011,
       "staticID": [
-        14748,
-        18703
+        17672,
+        19152
       ]
     },
     {
       "place": 62,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 9779,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 17432,
       "staticID": [
-        9244,
-        11017
+        2705,
+        3998,
+        1634
       ]
     },
     {
       "place": 63,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 13217,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 21028,
       "staticID": [
-        7819,
-        726
+        24257
       ]
     },
     {
       "place": 64,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 503,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 2122,
       "staticID": [
-        12118,
-        17186,
-        17185
+        20271
       ]
     },
     {
       "place": 65,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 2156,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 6236,
       "staticID": [
-        11940
+        613,
+        748,
+        1749
       ]
     },
     {
       "place": 66,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 1196,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 6937,
       "staticID": [
-        10445,
-        8939,
-        9385
+        18924,
+        13622
       ]
     },
     {
       "place": 67,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 7494,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 9960,
       "staticID": [
-        5164,
-        3955,
-        4007
+        12432
       ]
     },
     {
       "place": 68,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 8218,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 8914,
       "staticID": [
-        18501
+        14750
       ]
     },
     {
       "place": 69,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 12907,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 12728,
       "staticID": [
-        13782,
-        15448,
-        15419
+        23025
       ]
     },
     {
       "place": 70,
       "category": "C",
-      "prize": "Большой игровой коврик для мышки",
-      "ticketId": 5681,
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 12759,
       "staticID": [
-        1188
+        22700,
+        18659
       ]
     },
     {
       "place": 71,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 13298,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 364,
       "staticID": [
-        3352,
-        3888
+        15186
       ]
     },
     {
       "place": 72,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 6029,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 1969,
+      "staticID": [
+        17446,
+        12856
+      ]
+    },
+    {
+      "place": 73,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 19887,
+      "staticID": [
+        15473
+      ]
+    },
+    {
+      "place": 74,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 22993,
+      "staticID": [
+        24138
+      ]
+    },
+    {
+      "place": 75,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 3366,
+      "staticID": [
+        17185,
+        17186,
+        12118
+      ]
+    },
+    {
+      "place": 76,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 6316,
+      "staticID": [
+        8414
+      ]
+    },
+    {
+      "place": 77,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 4633,
+      "staticID": [
+        11492
+      ]
+    },
+    {
+      "place": 78,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 23026,
+      "staticID": [
+        3373,
+        8888,
+        8499
+      ]
+    },
+    {
+      "place": 79,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 20830,
+      "staticID": [
+        20711
+      ]
+    },
+    {
+      "place": 80,
+      "category": "C",
+      "prize": "Redragon Клавиатура механическая игровая Lakshmi",
+      "ticketId": 23879,
+      "staticID": [
+        6529,
+        6805,
+        5696
+      ]
+    },
+    {
+      "place": 81,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 15356,
+      "staticID": [
+        23628,
+        20671
+      ]
+    },
+    {
+      "place": 82,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 21728,
+      "staticID": [
+        18130
+      ]
+    },
+    {
+      "place": 83,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 10354,
+      "staticID": [
+        22659
+      ]
+    },
+    {
+      "place": 84,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 20894,
+      "staticID": [
+        13204,
+        16199
+      ]
+    },
+    {
+      "place": 85,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 9848,
+      "staticID": [
+        22256
+      ]
+    },
+    {
+      "place": 86,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 20756,
+      "staticID": [
+        24296
+      ]
+    },
+    {
+      "place": 87,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 4929,
+      "staticID": [
+        21036
+      ]
+    },
+    {
+      "place": 88,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 9163,
+      "staticID": [
+        22816
+      ]
+    },
+    {
+      "place": 89,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 23250,
+      "staticID": [
+        18514,
+        17232
+      ]
+    },
+    {
+      "place": 90,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 3544,
+      "staticID": [
+        18592,
+        8515
+      ]
+    },
+    {
+      "place": 91,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 21182,
+      "staticID": [
+        19932
+      ]
+    },
+    {
+      "place": 92,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 5469,
+      "staticID": [
+        21665
+      ]
+    },
+    {
+      "place": 93,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 22250,
+      "staticID": [
+        24319,
+        24730
+      ]
+    },
+    {
+      "place": 94,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 4268,
+      "staticID": [
+        21672
+      ]
+    },
+    {
+      "place": 95,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 23687,
+      "staticID": [
+        15564
+      ]
+    },
+    {
+      "place": 96,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 23431,
+      "staticID": [
+        17001,
+        12511,
+        17935
+      ]
+    },
+    {
+      "place": 97,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 3162,
+      "staticID": [
+        22108,
+        22040,
+        21627
+      ]
+    },
+    {
+      "place": 98,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 20661,
+      "staticID": [
+        24355
+      ]
+    },
+    {
+      "place": 99,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 13650,
+      "staticID": [
+        15960
+      ]
+    },
+    {
+      "place": 100,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 23976,
+      "staticID": [
+        23754,
+        24004
+      ]
+    },
+    {
+      "place": 101,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 8518,
+      "staticID": [
+        16153,
+        18411,
+        14249
+      ]
+    },
+    {
+      "place": 102,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 21551,
+      "staticID": [
+        8918,
+        3367
+      ]
+    },
+    {
+      "place": 103,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 21772,
+      "staticID": [
+        24646,
+        24448,
+        24490
+      ]
+    },
+    {
+      "place": 104,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 12799,
+      "staticID": [
+        21778,
+        6753
+      ]
+    },
+    {
+      "place": 105,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 19142,
+      "staticID": [
+        15095,
+        1984,
+        1546
+      ]
+    },
+    {
+      "place": 106,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 15057,
+      "staticID": [
+        21228
+      ]
+    },
+    {
+      "place": 107,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 3635,
+      "staticID": [
+        8222
+      ]
+    },
+    {
+      "place": 108,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 11692,
+      "staticID": [
+        22049,
+        21561,
+        16234
+      ]
+    },
+    {
+      "place": 109,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 8577,
+      "staticID": [
+        22828,
+        22524,
+        22906
+      ]
+    },
+    {
+      "place": 110,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 1653,
+      "staticID": [
+        24862,
+        5908
+      ]
+    },
+    {
+      "place": 111,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 15066,
+      "staticID": [
+        24178,
+        8765,
+        23533
+      ]
+    },
+    {
+      "place": 112,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 18665,
+      "staticID": [
+        24119
+      ]
+    },
+    {
+      "place": 113,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 1694,
+      "staticID": [
+        19705
+      ]
+    },
+    {
+      "place": 114,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 4083,
+      "staticID": [
+        18371,
+        15918
+      ]
+    },
+    {
+      "place": 115,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 19640,
+      "staticID": [
+        23442
+      ]
+    },
+    {
+      "place": 116,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 5828,
+      "staticID": [
+        23434,
+        22016
+      ]
+    },
+    {
+      "place": 117,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 17913,
+      "staticID": [
+        13281,
+        23496,
+        5812
+      ]
+    },
+    {
+      "place": 118,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 667,
+      "staticID": [
+        18604
+      ]
+    },
+    {
+      "place": 119,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 4647,
+      "staticID": [
+        7978
+      ]
+    },
+    {
+      "place": 120,
+      "category": "C",
+      "prize": "FIFINE Конденсаторный USB-микрофон A6V",
+      "ticketId": 2834,
+      "staticID": [
+        13208,
+        13207,
+        13008
+      ]
+    },
+    {
+      "place": 121,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 3699,
+      "staticID": [
+        25001,
+        12223,
+        23023
+      ]
+    },
+    {
+      "place": 122,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 19096,
+      "staticID": [
+        22518
+      ]
+    },
+    {
+      "place": 123,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 20720,
+      "staticID": [
+        24488,
+        3820
+      ]
+    },
+    {
+      "place": 124,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 6229,
+      "staticID": [
+        17214
+      ]
+    },
+    {
+      "place": 125,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 10569,
+      "staticID": [
+        15182
+      ]
+    },
+    {
+      "place": 126,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 5227,
       "staticID": [
         5168,
         4718,
@@ -735,1708 +1304,815 @@
       ]
     },
     {
-      "place": 73,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 12839,
-      "staticID": [
-        19174,
-        20930,
-        19400
-      ]
-    },
-    {
-      "place": 74,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 13960,
-      "staticID": [
-        12328,
-        12845
-      ]
-    },
-    {
-      "place": 75,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 11190,
-      "staticID": [
-        16964,
-        14320
-      ]
-    },
-    {
-      "place": 76,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 6743,
-      "staticID": [
-        13920,
-        17596
-      ]
-    },
-    {
-      "place": 77,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 12448,
-      "staticID": [
-        16519
-      ]
-    },
-    {
-      "place": 78,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 3079,
-      "staticID": [
-        17851,
-        18555,
-        17205
-      ]
-    },
-    {
-      "place": 79,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 8268,
-      "staticID": [
-        13542
-      ]
-    },
-    {
-      "place": 80,
-      "category": "D",
-      "prize": "Överflöd Gemera",
-      "ticketId": 2867,
-      "staticID": [
-        15936,
-        15914
-      ]
-    },
-    {
-      "place": 81,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 2951,
-      "staticID": [
-        16859
-      ]
-    },
-    {
-      "place": 82,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 4313,
-      "staticID": [
-        17936
-      ]
-    },
-    {
-      "place": 83,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 3464,
-      "staticID": [
-        18924,
-        13622
-      ]
-    },
-    {
-      "place": 84,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 163,
-      "staticID": [
-        17005,
-        14025
-      ]
-    },
-    {
-      "place": 85,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 5362,
-      "staticID": [
-        6805,
-        6529,
-        5696
-      ]
-    },
-    {
-      "place": 86,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 6574,
-      "staticID": [
-        5164,
-        3955,
-        4007
-      ]
-    },
-    {
-      "place": 87,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 13656,
-      "staticID": [
-        16293,
-        1640,
-        1954
-      ]
-    },
-    {
-      "place": 88,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 301,
-      "staticID": [
-        10116,
-        10765
-      ]
-    },
-    {
-      "place": 89,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 12243,
-      "staticID": [
-        13783,
-        14689,
-        14761
-      ]
-    },
-    {
-      "place": 90,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 3497,
-      "staticID": [
-        11338,
-        11418,
-        10195
-      ]
-    },
-    {
-      "place": 91,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 5988,
-      "staticID": [
-        8414
-      ]
-    },
-    {
-      "place": 92,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 4314,
-      "staticID": [
-        6847,
-        6947
-      ]
-    },
-    {
-      "place": 93,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 1162,
-      "staticID": [
-        14344
-      ]
-    },
-    {
-      "place": 94,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 11993,
-      "staticID": [
-        10674
-      ]
-    },
-    {
-      "place": 95,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 9459,
-      "staticID": [
-        16277,
-        18598,
-        15930
-      ]
-    },
-    {
-      "place": 96,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 10508,
-      "staticID": [
-        18651
-      ]
-    },
-    {
-      "place": 97,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 8279,
-      "staticID": [
-        18410
-      ]
-    },
-    {
-      "place": 98,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 8392,
-      "staticID": [
-        11523
-      ]
-    },
-    {
-      "place": 99,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 9738,
-      "staticID": [
-        12398,
-        6553
-      ]
-    },
-    {
-      "place": 100,
-      "category": "D",
-      "prize": "Karin Tundra",
-      "ticketId": 5797,
-      "staticID": [
-        18282
-      ]
-    },
-    {
-      "place": 101,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 13109,
-      "staticID": [
-        19808
-      ]
-    },
-    {
-      "place": 102,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 3976,
-      "staticID": [
-        8656
-      ]
-    },
-    {
-      "place": 103,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 10375,
-      "staticID": [
-        17932
-      ]
-    },
-    {
-      "place": 104,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 13668,
-      "staticID": [
-        19898
-      ]
-    },
-    {
-      "place": 105,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 10996,
-      "staticID": [
-        9244,
-        11017
-      ]
-    },
-    {
-      "place": 106,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 4280,
-      "staticID": [
-        11185,
-        8958
-      ]
-    },
-    {
-      "place": 107,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 6098,
-      "staticID": [
-        12740,
-        14390,
-        9755
-      ]
-    },
-    {
-      "place": 108,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 9336,
-      "staticID": [
-        6214
-      ]
-    },
-    {
-      "place": 109,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 8734,
-      "staticID": [
-        18444
-      ]
-    },
-    {
-      "place": 110,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 12845,
-      "staticID": [
-        19603
-      ]
-    },
-    {
-      "place": 111,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 1083,
-      "staticID": [
-        10739
-      ]
-    },
-    {
-      "place": 112,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 993,
-      "staticID": [
-        14748,
-        18703
-      ]
-    },
-    {
-      "place": 113,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 10839,
-      "staticID": [
-        2719,
-        3706,
-        4352
-      ]
-    },
-    {
-      "place": 114,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 3427,
-      "staticID": [
-        12856,
-        17446
-      ]
-    },
-    {
-      "place": 115,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 8705,
-      "staticID": [
-        19226
-      ]
-    },
-    {
-      "place": 116,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 3034,
-      "staticID": [
-        15589
-      ]
-    },
-    {
-      "place": 117,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 2316,
-      "staticID": [
-        16473,
-        15727
-      ]
-    },
-    {
-      "place": 118,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 11024,
-      "staticID": [
-        17559,
-        13939
-      ]
-    },
-    {
-      "place": 119,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 6224,
-      "staticID": [
-        10422
-      ]
-    },
-    {
-      "place": 120,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 2169,
-      "staticID": [
-        8988,
-        12424,
-        19120
-      ]
-    },
-    {
-      "place": 121,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 3979,
-      "staticID": [
-        11572,
-        12240
-      ]
-    },
-    {
-      "place": 122,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 4544,
-      "staticID": [
-        8954,
-        17483
-      ]
-    },
-    {
-      "place": 123,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 7433,
-      "staticID": [
-        16265
-      ]
-    },
-    {
-      "place": 124,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 2395,
-      "staticID": [
-        13782,
-        15448,
-        15419
-      ]
-    },
-    {
-      "place": 125,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 1396,
-      "staticID": [
-        12132
-      ]
-    },
-    {
-      "place": 126,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 9958,
-      "staticID": [
-        19326
-      ]
-    },
-    {
       "place": 127,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 4256,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 13064,
       "staticID": [
-        10759
+        23294,
+        22695
       ]
     },
     {
       "place": 128,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 10671,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 136,
       "staticID": [
-        19297
+        21728,
+        7740
       ]
     },
     {
       "place": 129,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 14,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 1642,
       "staticID": [
-        8657,
-        12751,
-        10248
+        21484
       ]
     },
     {
       "place": 130,
-      "category": "D",
-      "prize": "Übermacht M5 G90",
-      "ticketId": 8486,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 9675,
       "staticID": [
-        18279
+        12079,
+        20210
       ]
     },
     {
       "place": 131,
-      "category": "E",
-      "prize": "50 000 SM Coins",
-      "ticketId": 14281,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 15141,
       "staticID": [
-        8141,
-        17306
+        3953,
+        3933,
+        3347
       ]
     },
     {
       "place": 132,
-      "category": "E",
-      "prize": "50 000 SM Coins",
-      "ticketId": 11378,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 3235,
       "staticID": [
-        20143
+        21732,
+        21676
       ]
     },
     {
       "place": 133,
-      "category": "E",
-      "prize": "50 000 SM Coins",
-      "ticketId": 1080,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 2318,
       "staticID": [
-        16219
+        533
       ]
     },
     {
       "place": 134,
-      "category": "E",
-      "prize": "50 000 SM Coins",
-      "ticketId": 12705,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 8714,
       "staticID": [
-        9394,
-        9029
+        18444,
+        21890,
+        23352
       ]
     },
     {
       "place": 135,
-      "category": "E",
-      "prize": "50 000 SM Coins",
-      "ticketId": 7023,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 21253,
       "staticID": [
-        18130
+        23403,
+        23092,
+        23191
       ]
     },
     {
       "place": 136,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 2555,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 19475,
       "staticID": [
-        18370,
-        12216,
-        16248
+        23426,
+        23679
       ]
     },
     {
       "place": 137,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 3640,
-      "staticID": [
-        3621,
-        5014,
-        3902
-      ]
-    },
-    {
-      "place": 138,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 11599,
-      "staticID": [
-        3820
-      ]
-    },
-    {
-      "place": 139,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 10158,
-      "staticID": [
-        19060
-      ]
-    },
-    {
-      "place": 140,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 9192,
-      "staticID": [
-        19607,
-        18331
-      ]
-    },
-    {
-      "place": 141,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 6295,
-      "staticID": [
-        12320
-      ]
-    },
-    {
-      "place": 142,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 9052,
-      "staticID": [
-        11216,
-        12171,
-        10767
-      ]
-    },
-    {
-      "place": 143,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 2987,
-      "staticID": [
-        17568,
-        19279
-      ]
-    },
-    {
-      "place": 144,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 11316,
-      "staticID": [
-        17488,
-        17645,
-        7160
-      ]
-    },
-    {
-      "place": 145,
-      "category": "E",
-      "prize": "30 000 SM Coins",
-      "ticketId": 3207,
-      "staticID": [
-        13338
-      ]
-    },
-    {
-      "place": 146,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 12462,
-      "staticID": [
-        17111
-      ]
-    },
-    {
-      "place": 147,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 8240,
-      "staticID": [
-        1530,
-        1774
-      ]
-    },
-    {
-      "place": 148,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 4907,
-      "staticID": [
-        17882
-      ]
-    },
-    {
-      "place": 149,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 13206,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 23869,
       "staticID": [
         18719
       ]
     },
     {
-      "place": 150,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 13179,
+      "place": 138,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 6772,
       "staticID": [
-        15729
+        23082,
+        18475
       ]
     },
     {
-      "place": 151,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 43,
+      "place": 139,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 12506,
       "staticID": [
-        15995
+        19197,
+        22570,
+        13992
       ]
     },
     {
-      "place": 152,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 2552,
+      "place": 140,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 6891,
       "staticID": [
-        4184,
-        4532
-      ]
-    },
-    {
-      "place": 153,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 7466,
-      "staticID": [
-        3942
-      ]
-    },
-    {
-      "place": 154,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 5160,
-      "staticID": [
-        15818,
-        18775
-      ]
-    },
-    {
-      "place": 155,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 2978,
-      "staticID": [
-        17282
-      ]
-    },
-    {
-      "place": 156,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 4185,
-      "staticID": [
-        18061,
-        17994
-      ]
-    },
-    {
-      "place": 157,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 10699,
-      "staticID": [
-        19899
-      ]
-    },
-    {
-      "place": 158,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 13395,
-      "staticID": [
-        20513
-      ]
-    },
-    {
-      "place": 159,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 3926,
-      "staticID": [
-        17188
-      ]
-    },
-    {
-      "place": 160,
-      "category": "E",
-      "prize": "20 000 SM Coins",
-      "ticketId": 12295,
-      "staticID": [
-        7770,
-        9506
-      ]
-    },
-    {
-      "place": 161,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 11279,
-      "staticID": [
-        18647
-      ]
-    },
-    {
-      "place": 162,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 9187,
-      "staticID": [
-        19547
-      ]
-    },
-    {
-      "place": 163,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 3006,
-      "staticID": [
-        9619,
-        8007
-      ]
-    },
-    {
-      "place": 164,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 9400,
-      "staticID": [
-        2719,
+        4352,
         3706,
-        4352
+        2719
       ]
     },
     {
-      "place": 165,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 10755,
+      "place": 141,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 22584,
       "staticID": [
-        5575,
-        8443
+        24463
       ]
     },
     {
-      "place": 166,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 146,
-      "staticID": [
-        10944
-      ]
-    },
-    {
-      "place": 167,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 12712,
-      "staticID": [
-        16473,
-        15727
-      ]
-    },
-    {
-      "place": 168,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 5631,
-      "staticID": [
-        16235
-      ]
-    },
-    {
-      "place": 169,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 8047,
-      "staticID": [
-        13281,
-        5812
-      ]
-    },
-    {
-      "place": 170,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 11083,
-      "staticID": [
-        20141
-      ]
-    },
-    {
-      "place": 171,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 11708,
-      "staticID": [
-        13163,
-        15188
-      ]
-    },
-    {
-      "place": 172,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 5461,
-      "staticID": [
-        10676
-      ]
-    },
-    {
-      "place": 173,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 5496,
-      "staticID": [
-        15589
-      ]
-    },
-    {
-      "place": 174,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 361,
-      "staticID": [
-        10321
-      ]
-    },
-    {
-      "place": 175,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 10115,
-      "staticID": [
-        17026
-      ]
-    },
-    {
-      "place": 176,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 6624,
-      "staticID": [
-        18332,
-        17506
-      ]
-    },
-    {
-      "place": 177,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 8699,
-      "staticID": [
-        18987
-      ]
-    },
-    {
-      "place": 178,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 9347,
-      "staticID": [
-        19361
-      ]
-    },
-    {
-      "place": 179,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 3333,
-      "staticID": [
-        13783,
-        14689,
-        14761
-      ]
-    },
-    {
-      "place": 180,
-      "category": "E",
-      "prize": "15 000 SM Coins",
-      "ticketId": 8406,
-      "staticID": [
-        19013,
-        17441
-      ]
-    },
-    {
-      "place": 181,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 813,
-      "staticID": [
-        12954,
-        12921
-      ]
-    },
-    {
-      "place": 182,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 3535,
-      "staticID": [
-        7032,
-        17989
-      ]
-    },
-    {
-      "place": 183,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 570,
-      "staticID": [
-        10536,
-        13458
-      ]
-    },
-    {
-      "place": 184,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 2540,
-      "staticID": [
-        16153,
-        14249,
-        18411
-      ]
-    },
-    {
-      "place": 185,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 12877,
-      "staticID": [
-        18651
-      ]
-    },
-    {
-      "place": 186,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 5608,
-      "staticID": [
-        17571,
-        4853
-      ]
-    },
-    {
-      "place": 187,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 4458,
-      "staticID": [
-        12740,
-        14390,
-        9755
-      ]
-    },
-    {
-      "place": 188,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 10522,
-      "staticID": [
-        5831
-      ]
-    },
-    {
-      "place": 189,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 9100,
-      "staticID": [
-        18875,
-        18913
-      ]
-    },
-    {
-      "place": 190,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 9376,
-      "staticID": [
-        19249
-      ]
-    },
-    {
-      "place": 191,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 9762,
-      "staticID": [
-        8657,
-        12751,
-        10248
-      ]
-    },
-    {
-      "place": 192,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 13856,
-      "staticID": [
-        18444
-      ]
-    },
-    {
-      "place": 193,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 7020,
-      "staticID": [
-        10116,
-        10765
-      ]
-    },
-    {
-      "place": 194,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 4798,
-      "staticID": [
-        10094,
-        19187
-      ]
-    },
-    {
-      "place": 195,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 9685,
-      "staticID": [
-        19025,
-        20306
-      ]
-    },
-    {
-      "place": 196,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 3773,
-      "staticID": [
-        8403,
-        16494
-      ]
-    },
-    {
-      "place": 197,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 9524,
-      "staticID": [
-        16293,
-        1640,
-        1954
-      ]
-    },
-    {
-      "place": 198,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 8880,
-      "staticID": [
-        17936
-      ]
-    },
-    {
-      "place": 199,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 13435,
-      "staticID": [
-        884,
-        883
-      ]
-    },
-    {
-      "place": 200,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 5402,
-      "staticID": [
-        8489
-      ]
-    },
-    {
-      "place": 201,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 12161,
-      "staticID": [
-        17214
-      ]
-    },
-    {
-      "place": 202,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 4254,
-      "staticID": [
-        18161
-      ]
-    },
-    {
-      "place": 203,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 2972,
-      "staticID": [
-        9938
-      ]
-    },
-    {
-      "place": 204,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 7373,
-      "staticID": [
-        14046
-      ]
-    },
-    {
-      "place": 205,
-      "category": "E",
-      "prize": "10 000 SM Coins",
-      "ticketId": 8832,
-      "staticID": [
-        3439,
-        1138,
-        1196
-      ]
-    },
-    {
-      "place": 206,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 9899,
-      "staticID": [
-        3933,
-        3347,
-        3953
-      ]
-    },
-    {
-      "place": 207,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 2872,
-      "staticID": [
-        7903,
-        8521
-      ]
-    },
-    {
-      "place": 208,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 4278,
-      "staticID": [
-        17423,
-        17166
-      ]
-    },
-    {
-      "place": 209,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 1880,
-      "staticID": [
-        12132
-      ]
-    },
-    {
-      "place": 210,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 7523,
-      "staticID": [
-        11572,
-        12240
-      ]
-    },
-    {
-      "place": 211,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 5044,
-      "staticID": [
-        5908
-      ]
-    },
-    {
-      "place": 212,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 12425,
-      "staticID": [
-        14748,
-        18703
-      ]
-    },
-    {
-      "place": 213,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6524,
+      "place": 142,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 9127,
       "staticID": [
         6214
       ]
     },
     {
-      "place": 214,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 8064,
+      "place": 143,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 8846,
       "staticID": [
-        8954,
-        17483
-      ]
-    },
-    {
-      "place": 215,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 8799,
-      "staticID": [
-        12856,
-        17446
-      ]
-    },
-    {
-      "place": 216,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 1206,
-      "staticID": [
-        14831,
-        2184
-      ]
-    },
-    {
-      "place": 217,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6194,
-      "staticID": [
-        15186
-      ]
-    },
-    {
-      "place": 218,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 10949,
-      "staticID": [
-        19174,
-        20930,
-        19400
-      ]
-    },
-    {
-      "place": 219,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 4565,
-      "staticID": [
-        8232,
-        8689,
-        13368
-      ]
-    },
-    {
-      "place": 220,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 13756,
-      "staticID": [
-        13542
-      ]
-    },
-    {
-      "place": 221,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 13534,
-      "staticID": [
-        19277
-      ]
-    },
-    {
-      "place": 222,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 2852,
-      "staticID": [
-        16878
-      ]
-    },
-    {
-      "place": 223,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 12757,
-      "staticID": [
-        17304
-      ]
-    },
-    {
-      "place": 224,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6000,
-      "staticID": [
-        7740
-      ]
-    },
-    {
-      "place": 225,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 13865,
-      "staticID": [
-        20078
-      ]
-    },
-    {
-      "place": 226,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6343,
-      "staticID": [
-        12398,
-        6553
-      ]
-    },
-    {
-      "place": 227,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 9712,
-      "staticID": [
-        13782,
-        15448,
-        15419
-      ]
-    },
-    {
-      "place": 228,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 11104,
-      "staticID": [
-        13920,
-        17596
-      ]
-    },
-    {
-      "place": 229,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 1142,
-      "staticID": [
-        15564
-      ]
-    },
-    {
-      "place": 230,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 7467,
-      "staticID": [
-        5164,
-        3955,
-        4007
-      ]
-    },
-    {
-      "place": 231,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 13331,
-      "staticID": [
+        21631,
         8750
       ]
     },
     {
-      "place": 232,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 11304,
+      "place": 144,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 19968,
+      "staticID": [
+        6098
+      ]
+    },
+    {
+      "place": 145,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 4747,
+      "staticID": [
+        15188,
+        13163
+      ]
+    },
+    {
+      "place": 146,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 3396,
+      "staticID": [
+        13087
+      ]
+    },
+    {
+      "place": 147,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 10092,
+      "staticID": [
+        22657
+      ]
+    },
+    {
+      "place": 148,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 3721,
+      "staticID": [
+        21203,
+        18801
+      ]
+    },
+    {
+      "place": 149,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 3186,
+      "staticID": [
+        6816
+      ]
+    },
+    {
+      "place": 150,
+      "category": "C",
+      "prize": "URZUS Наушники проводные игровые с микрофоном для ПК",
+      "ticketId": 23128,
+      "staticID": [
+        25074,
+        20253
+      ]
+    },
+    {
+      "place": 151,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 11377,
+      "staticID": [
+        20446,
+        18733,
+        20710
+      ]
+    },
+    {
+      "place": 152,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 19208,
+      "staticID": [
+        23320
+      ]
+    },
+    {
+      "place": 153,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 22642,
+      "staticID": [
+        12171,
+        11216,
+        10767
+      ]
+    },
+    {
+      "place": 154,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 228,
+      "staticID": [
+        18154,
+        17636
+      ]
+    },
+    {
+      "place": 155,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 17030,
+      "staticID": [
+        21991,
+        23508
+      ]
+    },
+    {
+      "place": 156,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 21866,
+      "staticID": [
+        21723,
+        23795,
+        24506
+      ]
+    },
+    {
+      "place": 157,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 20101,
+      "staticID": [
+        23161
+      ]
+    },
+    {
+      "place": 158,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 8983,
+      "staticID": [
+        18647
+      ]
+    },
+    {
+      "place": 159,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 23175,
+      "staticID": [
+        23497,
+        23317
+      ]
+    },
+    {
+      "place": 160,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 15342,
+      "staticID": [
+        22686
+      ]
+    },
+    {
+      "place": 161,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 13224,
+      "staticID": [
+        11017,
+        9244
+      ]
+    },
+    {
+      "place": 162,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 8460,
+      "staticID": [
+        22718,
+        16169,
+        1181
+      ]
+    },
+    {
+      "place": 163,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 11976,
+      "staticID": [
+        23084
+      ]
+    },
+    {
+      "place": 164,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 7515,
+      "staticID": [
+        21945
+      ]
+    },
+    {
+      "place": 165,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 1729,
+      "staticID": [
+        10321
+      ]
+    },
+    {
+      "place": 166,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 9463,
+      "staticID": [
+        15485
+      ]
+    },
+    {
+      "place": 167,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 3495,
+      "staticID": [
+        726,
+        7819
+      ]
+    },
+    {
+      "place": 168,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 7702,
       "staticID": [
         10239
       ]
     },
     {
-      "place": 233,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 5310,
-      "staticID": [
-        15936,
-        15914
-      ]
-    },
-    {
-      "place": 234,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 9776,
-      "staticID": [
-        1188
-      ]
-    },
-    {
-      "place": 235,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 653,
-      "staticID": [
-        10674
-      ]
-    },
-    {
-      "place": 236,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6404,
-      "staticID": [
-        8988,
-        12424,
-        19120
-      ]
-    },
-    {
-      "place": 237,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 5272,
-      "staticID": [
-        17851,
-        18555,
-        17205
-      ]
-    },
-    {
-      "place": 238,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 5657,
-      "staticID": [
-        3765
-      ]
-    },
-    {
-      "place": 239,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 12337,
+      "place": 169,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 13739,
       "staticID": [
         20315,
         17709
       ]
     },
     {
-      "place": 240,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 184,
+      "place": 170,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 6181,
       "staticID": [
-        15744
+        22328,
+        21908
       ]
     },
     {
-      "place": 241,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 2036,
+      "place": 171,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 14487,
+      "staticID": [
+        23225
+      ]
+    },
+    {
+      "place": 172,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 1805,
+      "staticID": [
+        21560
+      ]
+    },
+    {
+      "place": 173,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 17965,
+      "staticID": [
+        23805
+      ]
+    },
+    {
+      "place": 174,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 17201,
       "staticID": [
         3366
       ]
     },
     {
-      "place": 242,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 12464,
+      "place": 175,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 12914,
       "staticID": [
-        11,
-        478
+        22998,
+        12327
       ]
     },
     {
-      "place": 243,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 4568,
+      "place": 176,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 241,
       "staticID": [
-        5034,
-        19440
+        8124,
+        3871
       ]
     },
     {
-      "place": 244,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 10712,
+      "place": 177,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 1723,
       "staticID": [
-        18924,
-        13622
+        17848,
+        17826
       ]
     },
     {
-      "place": 245,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 6879,
+      "place": 178,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 21547,
       "staticID": [
-        8515,
-        18592
+        3734,
+        24491
       ]
     },
     {
-      "place": 246,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 9227,
+      "place": 179,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 8475,
       "staticID": [
-        9723,
-        10436,
-        10444
+        21603,
+        23344,
+        20143
       ]
     },
     {
-      "place": 247,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 9223,
+      "place": 180,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 16051,
       "staticID": [
-        9244,
-        11017
+        1127,
+        22557,
+        2721
       ]
     },
     {
-      "place": 248,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 4060,
+      "place": 181,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 8065,
+      "staticID": [
+        16248,
+        12216,
+        18370
+      ]
+    },
+    {
+      "place": 182,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 15482,
+      "staticID": [
+        21112
+      ]
+    },
+    {
+      "place": 183,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 20593,
+      "staticID": [
+        23572,
+        17026
+      ]
+    },
+    {
+      "place": 184,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 9786,
+      "staticID": [
+        21915
+      ]
+    },
+    {
+      "place": 185,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 6304,
+      "staticID": [
+        19138,
+        19629
+      ]
+    },
+    {
+      "place": 186,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 8233,
+      "staticID": [
+        21543
+      ]
+    },
+    {
+      "place": 187,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 19635,
+      "staticID": [
+        14425,
+        12455,
+        23337
+      ]
+    },
+    {
+      "place": 188,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 18616,
+      "staticID": [
+        4047
+      ]
+    },
+    {
+      "place": 189,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 6530,
+      "staticID": [
+        18157
+      ]
+    },
+    {
+      "place": 190,
+      "category": "C",
+      "prize": "DEFENDER Игровая мышка беспроводная с подсветкой Glory 3200 dpi",
+      "ticketId": 11197,
+      "staticID": [
+        22585
+      ]
+    },
+    {
+      "place": 191,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 13260,
+      "staticID": [
+        21889,
+        18568,
+        23353
+      ]
+    },
+    {
+      "place": 192,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 13553,
+      "staticID": [
+        14964,
+        21111
+      ]
+    },
+    {
+      "place": 193,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14003,
+      "staticID": [
+        6774
+      ]
+    },
+    {
+      "place": 194,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 16943,
+      "staticID": [
+        21721
+      ]
+    },
+    {
+      "place": 195,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 9704,
+      "staticID": [
+        21813
+      ]
+    },
+    {
+      "place": 196,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1831,
+      "staticID": [
+        19453
+      ]
+    },
+    {
+      "place": 197,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 463,
+      "staticID": [
+        21311
+      ]
+    },
+    {
+      "place": 198,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14021,
+      "staticID": [
+        21643,
+        22222
+      ]
+    },
+    {
+      "place": 199,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 13595,
+      "staticID": [
+        23886,
+        23268
+      ]
+    },
+    {
+      "place": 200,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 6954,
+      "staticID": [
+        10739
+      ]
+    },
+    {
+      "place": 201,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 13526,
+      "staticID": [
+        10944
+      ]
+    },
+    {
+      "place": 202,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 23006,
+      "staticID": [
+        23090
+      ]
+    },
+    {
+      "place": 203,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 3098,
+      "staticID": [
+        21761
+      ]
+    },
+    {
+      "place": 204,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 9303,
+      "staticID": [
+        24168,
+        8445
+      ]
+    },
+    {
+      "place": 205,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 4438,
+      "staticID": [
+        6656
+      ]
+    },
+    {
+      "place": 206,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 21708,
+      "staticID": [
+        24452
+      ]
+    },
+    {
+      "place": 207,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 16773,
+      "staticID": [
+        13542
+      ]
+    },
+    {
+      "place": 208,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1667,
+      "staticID": [
+        19496,
+        11564
+      ]
+    },
+    {
+      "place": 209,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 17647,
+      "staticID": [
+        21989,
+        24090,
+        23482
+      ]
+    },
+    {
+      "place": 210,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1668,
       "staticID": [
         11338,
         11418,
@@ -2444,374 +2120,21 @@
       ]
     },
     {
-      "place": 249,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 8508,
+      "place": 211,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 8434,
       "staticID": [
-        6693,
         6949,
-        7952
+        7952,
+        6693
       ]
     },
     {
-      "place": 250,
-      "category": "E",
-      "prize": "5 000 SM Coins",
-      "ticketId": 2869,
-      "staticID": [
-        12118,
-        17186,
-        17185
-      ]
-    },
-    {
-      "place": 251,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 10363,
-      "staticID": [
-        19917
-      ]
-    },
-    {
-      "place": 252,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 3600,
-      "staticID": [
-        10239
-      ]
-    },
-    {
-      "place": 253,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 13568,
-      "staticID": [
-        15387
-      ]
-    },
-    {
-      "place": 254,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 10794,
-      "staticID": [
-        14831,
-        2184
-      ]
-    },
-    {
-      "place": 255,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 2086,
-      "staticID": [
-        17351
-      ]
-    },
-    {
-      "place": 256,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 6907,
-      "staticID": [
-        19013,
-        17441
-      ]
-    },
-    {
-      "place": 257,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 8058,
-      "staticID": [
-        10422
-      ]
-    },
-    {
-      "place": 258,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9942,
-      "staticID": [
-        15818,
-        18775
-      ]
-    },
-    {
-      "place": 259,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 829,
-      "staticID": [
-        17113,
-        16881
-      ]
-    },
-    {
-      "place": 260,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 8345,
-      "staticID": [
-        5117,
-        5130
-      ]
-    },
-    {
-      "place": 261,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 3280,
-      "staticID": [
-        17807
-      ]
-    },
-    {
-      "place": 262,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 930,
-      "staticID": [
-        8141,
-        17306
-      ]
-    },
-    {
-      "place": 263,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9835,
-      "staticID": [
-        19815
-      ]
-    },
-    {
-      "place": 264,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 5196,
-      "staticID": [
-        17757,
-        10244
-      ]
-    },
-    {
-      "place": 265,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 4719,
-      "staticID": [
-        2065,
-        13332
-      ]
-    },
-    {
-      "place": 266,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 6951,
-      "staticID": [
-        18075
-      ]
-    },
-    {
-      "place": 267,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9775,
-      "staticID": [
-        16964,
-        14320
-      ]
-    },
-    {
-      "place": 268,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 11390,
-      "staticID": [
-        17214
-      ]
-    },
-    {
-      "place": 269,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 4797,
-      "staticID": [
-        3871,
-        8124
-      ]
-    },
-    {
-      "place": 270,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 6916,
-      "staticID": [
-        18764
-      ]
-    },
-    {
-      "place": 271,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 12564,
-      "staticID": [
-        13542
-      ]
-    },
-    {
-      "place": 272,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 8760,
-      "staticID": [
-        10878
-      ]
-    },
-    {
-      "place": 273,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 6310,
-      "staticID": [
-        17111
-      ]
-    },
-    {
-      "place": 274,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 10294,
-      "staticID": [
-        4004,
-        3684,
-        4363
-      ]
-    },
-    {
-      "place": 275,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 13022,
-      "staticID": [
-        8750
-      ]
-    },
-    {
-      "place": 276,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 13827,
-      "staticID": [
-        15918,
-        18371
-      ]
-    },
-    {
-      "place": 277,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 5015,
-      "staticID": [
-        18370,
-        12216,
-        16248
-      ]
-    },
-    {
-      "place": 278,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 13150,
-      "staticID": [
-        10321
-      ]
-    },
-    {
-      "place": 279,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 1950,
-      "staticID": [
-        7425
-      ]
-    },
-    {
-      "place": 280,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 14432,
-      "staticID": [
-        1950,
-        3201
-      ]
-    },
-    {
-      "place": 281,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9062,
-      "staticID": [
-        19166
-      ]
-    },
-    {
-      "place": 282,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 5195,
-      "staticID": [
-        12398,
-        6553
-      ]
-    },
-    {
-      "place": 283,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 5159,
-      "staticID": [
-        13442
-      ]
-    },
-    {
-      "place": 284,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 690,
-      "staticID": [
-        17200
-      ]
-    },
-    {
-      "place": 285,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 2013,
-      "staticID": [
-        16627,
-        16665
-      ]
-    },
-    {
-      "place": 286,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 1562,
-      "staticID": [
-        12132
-      ]
-    },
-    {
-      "place": 287,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9929,
+      "place": 212,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 3304,
       "staticID": [
         12740,
         14390,
@@ -2819,58 +2142,683 @@
       ]
     },
     {
-      "place": 288,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9165,
+      "place": 213,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 23816,
       "staticID": [
-        8988,
+        9076
+      ]
+    },
+    {
+      "place": 214,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2036,
+      "staticID": [
+        19765
+      ]
+    },
+    {
+      "place": 215,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 6749,
+      "staticID": [
+        4895,
+        24174
+      ]
+    },
+    {
+      "place": 216,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 23419,
+      "staticID": [
+        22995,
+        23009
+      ]
+    },
+    {
+      "place": 217,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 22183,
+      "staticID": [
+        17554,
+        24583,
+        23501
+      ]
+    },
+    {
+      "place": 218,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1760,
+      "staticID": [
+        18501
+      ]
+    },
+    {
+      "place": 219,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1126,
+      "staticID": [
+        17417
+      ]
+    },
+    {
+      "place": 220,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 16448,
+      "staticID": [
+        23744
+      ]
+    },
+    {
+      "place": 221,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2743,
+      "staticID": [
+        18009
+      ]
+    },
+    {
+      "place": 222,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2009,
+      "staticID": [
+        13782,
+        15419,
+        15448
+      ]
+    },
+    {
+      "place": 223,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 8786,
+      "staticID": [
+        22587,
+        19899
+      ]
+    },
+    {
+      "place": 224,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 18259,
+      "staticID": [
+        8285
+      ]
+    },
+    {
+      "place": 225,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 7973,
+      "staticID": [
+        11964
+      ]
+    },
+    {
+      "place": 226,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 7291,
+      "staticID": [
+        20930,
+        19400,
+        19174
+      ]
+    },
+    {
+      "place": 227,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 21445,
+      "staticID": [
+        17483,
+        8954
+      ]
+    },
+    {
+      "place": 228,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 15375,
+      "staticID": [
+        7201,
+        3869
+      ]
+    },
+    {
+      "place": 229,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 12231,
+      "staticID": [
+        852,
+        21174,
+        19984
+      ]
+    },
+    {
+      "place": 230,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 21311,
+      "staticID": [
+        17658
+      ]
+    },
+    {
+      "place": 231,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 9752,
+      "staticID": [
+        17559,
+        13939
+      ]
+    },
+    {
+      "place": 232,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14625,
+      "staticID": [
+        21839
+      ]
+    },
+    {
+      "place": 233,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 98,
+      "staticID": [
+        10765,
+        10116
+      ]
+    },
+    {
+      "place": 234,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 13802,
+      "staticID": [
+        19120,
         12424,
-        19120
+        8988
       ]
     },
     {
-      "place": 289,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 496,
+      "place": 235,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 7357,
       "staticID": [
-        15962,
-        17895
+        1178,
+        1120,
+        1158
       ]
     },
     {
-      "place": 290,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 8891,
+      "place": 236,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2526,
       "staticID": [
-        12223
+        11531,
+        10700
       ]
     },
     {
-      "place": 291,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 14231,
+      "place": 237,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14548,
       "staticID": [
-        17304
+        8693
       ]
     },
     {
-      "place": 292,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 13953,
+      "place": 238,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 8180,
+      "staticID": [
+        15729
+      ]
+    },
+    {
+      "place": 239,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 21264,
+      "staticID": [
+        14748,
+        18703
+      ]
+    },
+    {
+      "place": 240,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 19124,
+      "staticID": [
+        14831,
+        2184
+      ]
+    },
+    {
+      "place": 241,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14239,
+      "staticID": [
+        10836,
+        23735,
+        23550
+      ]
+    },
+    {
+      "place": 242,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 6392,
+      "staticID": [
+        25048,
+        11940
+      ]
+    },
+    {
+      "place": 243,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 8488,
+      "staticID": [
+        1950,
+        3201
+      ]
+    },
+    {
+      "place": 244,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2104,
+      "staticID": [
+        21398
+      ]
+    },
+    {
+      "place": 245,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 20898,
+      "staticID": [
+        22113,
+        21970,
+        1251
+      ]
+    },
+    {
+      "place": 246,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 1750,
+      "staticID": [
+        20773,
+        18180
+      ]
+    },
+    {
+      "place": 247,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 3395,
+      "staticID": [
+        12751,
+        10248,
+        8657
+      ]
+    },
+    {
+      "place": 248,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 21160,
+      "staticID": [
+        22098,
+        21389
+      ]
+    },
+    {
+      "place": 249,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 14364,
+      "staticID": [
+        14761,
+        14689,
+        13783
+      ]
+    },
+    {
+      "place": 250,
+      "category": "C",
+      "prize": "ИМПУЛЬС МАРКЕТ Коврик большой игровой для компьютерной мышки 90x40 см",
+      "ticketId": 2854,
       "staticID": [
         10676
       ]
     },
     {
-      "place": 293,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 591,
+      "place": 251,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 6699,
+      "staticID": [
+        22225
+      ]
+    },
+    {
+      "place": 252,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 16070,
+      "staticID": [
+        14831,
+        2184
+      ]
+    },
+    {
+      "place": 253,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 7649,
+      "staticID": [
+        13208,
+        13207,
+        13008
+      ]
+    },
+    {
+      "place": 254,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 4025,
+      "staticID": [
+        22700,
+        18659
+      ]
+    },
+    {
+      "place": 255,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 11808,
+      "staticID": [
+        21631,
+        8750
+      ]
+    },
+    {
+      "place": 256,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 15764,
+      "staticID": [
+        10321
+      ]
+    },
+    {
+      "place": 257,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 17628,
+      "staticID": [
+        23662,
+        24519,
+        24521
+      ]
+    },
+    {
+      "place": 258,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 4014,
+      "staticID": [
+        19765
+      ]
+    },
+    {
+      "place": 259,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 4036,
+      "staticID": [
+        211
+      ]
+    },
+    {
+      "place": 260,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 6348,
+      "staticID": [
+        18719
+      ]
+    },
+    {
+      "place": 261,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 2871,
+      "staticID": [
+        12171,
+        11216,
+        10767
+      ]
+    },
+    {
+      "place": 262,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 22756,
+      "staticID": [
+        22049,
+        21561,
+        16234
+      ]
+    },
+    {
+      "place": 263,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 8352,
+      "staticID": [
+        12845,
+        23556,
+        12328
+      ]
+    },
+    {
+      "place": 264,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 18868,
+      "staticID": [
+        9076
+      ]
+    },
+    {
+      "place": 265,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 10360,
+      "staticID": [
+        21989,
+        24090,
+        23482
+      ]
+    },
+    {
+      "place": 266,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 1657,
+      "staticID": [
+        20522
+      ]
+    },
+    {
+      "place": 267,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 2001,
+      "staticID": [
+        14750
+      ]
+    },
+    {
+      "place": 268,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 14597,
+      "staticID": [
+        22604
+      ]
+    },
+    {
+      "place": 269,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 14528,
+      "staticID": [
+        8124,
+        3871
+      ]
+    },
+    {
+      "place": 270,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 16710,
+      "staticID": [
+        20933
+      ]
+    },
+    {
+      "place": 271,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 692,
+      "staticID": [
+        18444,
+        21890,
+        23352
+      ]
+    },
+    {
+      "place": 272,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 18639,
+      "staticID": [
+        23754,
+        24004
+      ]
+    },
+    {
+      "place": 273,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 20931,
+      "staticID": [
+        21839
+      ]
+    },
+    {
+      "place": 274,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 22576,
+      "staticID": [
+        21228
+      ]
+    },
+    {
+      "place": 275,
+      "category": "D",
+      "prize": "Truffade Chiron",
+      "ticketId": 19547,
+      "staticID": [
+        4666,
+        1137,
+        894
+      ]
+    },
+    {
+      "place": 276,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 20062,
+      "staticID": [
+        5168,
+        4718,
+        3666
+      ]
+    },
+    {
+      "place": 277,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 14850,
+      "staticID": [
+        1494
+      ]
+    },
+    {
+      "place": 278,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 20117,
+      "staticID": [
+        24862,
+        5908
+      ]
+    },
+    {
+      "place": 279,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 5098,
+      "staticID": [
+        11017,
+        9244
+      ]
+    },
+    {
+      "place": 280,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 3876,
+      "staticID": [
+        21603,
+        23344,
+        20143
+      ]
+    },
+    {
+      "place": 281,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 8476,
       "staticID": [
         11338,
         11418,
@@ -2878,71 +2826,2171 @@
       ]
     },
     {
-      "place": 294,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 14441,
+      "place": 282,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 18805,
       "staticID": [
-        19277
+        25074,
+        20253
+      ]
+    },
+    {
+      "place": 283,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 21819,
+      "staticID": [
+        24479
+      ]
+    },
+    {
+      "place": 284,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 20293,
+      "staticID": [
+        19120,
+        12424,
+        8988
+      ]
+    },
+    {
+      "place": 285,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 4589,
+      "staticID": [
+        14964,
+        21111
+      ]
+    },
+    {
+      "place": 286,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 23757,
+      "staticID": [
+        726,
+        7819
+      ]
+    },
+    {
+      "place": 287,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 8785,
+      "staticID": [
+        2705,
+        3998,
+        1634
+      ]
+    },
+    {
+      "place": 288,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 20387,
+      "staticID": [
+        6930,
+        24604
+      ]
+    },
+    {
+      "place": 289,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 15720,
+      "staticID": [
+        25048,
+        11940
+      ]
+    },
+    {
+      "place": 290,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 10402,
+      "staticID": [
+        22998,
+        12327
+      ]
+    },
+    {
+      "place": 291,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 21853,
+      "staticID": [
+        21723,
+        23795,
+        24506
+      ]
+    },
+    {
+      "place": 292,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 2945,
+      "staticID": [
+        8261,
+        15678,
+        6660
+      ]
+    },
+    {
+      "place": 293,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 13009,
+      "staticID": [
+        13782,
+        15419,
+        15448
+      ]
+    },
+    {
+      "place": 294,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 691,
+      "staticID": [
+        7201,
+        3869
       ]
     },
     {
       "place": 295,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 4730,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 2895,
       "staticID": [
-        3366
+        21484
       ]
     },
     {
       "place": 296,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 5073,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 8825,
       "staticID": [
-        1188
+        684
       ]
     },
     {
       "place": 297,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 14063,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 3071,
+      "staticID": [
+        17185,
+        17186,
+        12118
+      ]
+    },
+    {
+      "place": 298,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 283,
+      "staticID": [
+        10571,
+        10824
+      ]
+    },
+    {
+      "place": 299,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 10003,
+      "staticID": [
+        21203,
+        18801
+      ]
+    },
+    {
+      "place": 300,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 23696,
+      "staticID": [
+        17001,
+        12511,
+        17935
+      ]
+    },
+    {
+      "place": 301,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 10914,
+      "staticID": [
+        22172,
+        22110,
+        1112
+      ]
+    },
+    {
+      "place": 302,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 22191,
+      "staticID": [
+        24339
+      ]
+    },
+    {
+      "place": 303,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 23230,
+      "staticID": [
+        21889,
+        18568,
+        23353
+      ]
+    },
+    {
+      "place": 304,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 347,
+      "staticID": [
+        20208,
+        3379
+      ]
+    },
+    {
+      "place": 305,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 16133,
+      "staticID": [
+        20446,
+        18733,
+        20710
+      ]
+    },
+    {
+      "place": 306,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 1997,
+      "staticID": [
+        8222
+      ]
+    },
+    {
+      "place": 307,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 8207,
+      "staticID": [
+        12751,
+        10248,
+        8657
+      ]
+    },
+    {
+      "place": 308,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 8730,
+      "staticID": [
+        6529,
+        6805,
+        5696
+      ]
+    },
+    {
+      "place": 309,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 5003,
+      "staticID": [
+        14761,
+        14689,
+        13783
+      ]
+    },
+    {
+      "place": 310,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 14703,
+      "staticID": [
+        6656
+      ]
+    },
+    {
+      "place": 311,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 20571,
+      "staticID": [
+        10944
+      ]
+    },
+    {
+      "place": 312,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 14241,
+      "staticID": [
+        23403,
+        23092,
+        23191
+      ]
+    },
+    {
+      "place": 313,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 12831,
+      "staticID": [
+        20930,
+        19400,
+        19174
+      ]
+    },
+    {
+      "place": 314,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 23484,
+      "staticID": [
+        13458,
+        10536
+      ]
+    },
+    {
+      "place": 315,
+      "category": "D",
+      "prize": "Übermacht M5 G90",
+      "ticketId": 16311,
+      "staticID": [
+        8677,
+        7871
+      ]
+    },
+    {
+      "place": 316,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 6854,
+      "staticID": [
+        6197
+      ]
+    },
+    {
+      "place": 317,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21420,
+      "staticID": [
+        15960
+      ]
+    },
+    {
+      "place": 318,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 5065,
+      "staticID": [
+        2833
+      ]
+    },
+    {
+      "place": 319,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 19442,
+      "staticID": [
+        24442,
+        24497,
+        23660
+      ]
+    },
+    {
+      "place": 320,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21022,
+      "staticID": [
+        24356
+      ]
+    },
+    {
+      "place": 321,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 22275,
+      "staticID": [
+        24407
+      ]
+    },
+    {
+      "place": 322,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 18779,
+      "staticID": [
+        12936
+      ]
+    },
+    {
+      "place": 323,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 5152,
+      "staticID": [
+        22170
+      ]
+    },
+    {
+      "place": 324,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 10929,
+      "staticID": [
+        22327
+      ]
+    },
+    {
+      "place": 325,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 18892,
+      "staticID": [
+        17554,
+        24583,
+        23501
+      ]
+    },
+    {
+      "place": 326,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 16155,
+      "staticID": [
+        3858
+      ]
+    },
+    {
+      "place": 327,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 5856,
+      "staticID": [
+        22352
+      ]
+    },
+    {
+      "place": 328,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 3385,
+      "staticID": [
+        349,
+        1410
+      ]
+    },
+    {
+      "place": 329,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 16342,
+      "staticID": [
+        23888
+      ]
+    },
+    {
+      "place": 330,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 11964,
+      "staticID": [
+        19197,
+        22570,
+        13992
+      ]
+    },
+    {
+      "place": 331,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 16979,
+      "staticID": [
+        22657
+      ]
+    },
+    {
+      "place": 332,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 2761,
+      "staticID": [
+        16153,
+        18411,
+        14249
+      ]
+    },
+    {
+      "place": 333,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 2338,
+      "staticID": [
+        19765
+      ]
+    },
+    {
+      "place": 334,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21232,
+      "staticID": [
+        12845,
+        23556,
+        12328
+      ]
+    },
+    {
+      "place": 335,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 19656,
+      "staticID": [
+        23426,
+        23679
+      ]
+    },
+    {
+      "place": 336,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 739,
+      "staticID": [
+        12240,
+        11572
+      ]
+    },
+    {
+      "place": 337,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21731,
+      "staticID": [
+        17111
+      ]
+    },
+    {
+      "place": 338,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 11534,
+      "staticID": [
+        25074,
+        20253
+      ]
+    },
+    {
+      "place": 339,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 2293,
+      "staticID": [
+        21203,
+        18801
+      ]
+    },
+    {
+      "place": 340,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 1649,
+      "staticID": [
+        21778,
+        6753
+      ]
+    },
+    {
+      "place": 341,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 12608,
+      "staticID": [
+        10739
+      ]
+    },
+    {
+      "place": 342,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 22570,
+      "staticID": [
+        24600
+      ]
+    },
+    {
+      "place": 343,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 5181,
+      "staticID": [
+        8414
+      ]
+    },
+    {
+      "place": 344,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 585,
       "staticID": [
         15584
       ]
     },
     {
-      "place": 298,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 2727,
+      "place": 345,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 5667,
       "staticID": [
-        1529,
-        11342
+        13087
       ]
     },
     {
-      "place": 299,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 3430,
+      "place": 346,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 19457,
       "staticID": [
-        16277,
-        18598,
-        15930
+        23090
       ]
     },
     {
-      "place": 300,
-      "category": "N",
-      "prize": "Santa Maria Premium Platinum 30 дн.",
-      "ticketId": 9114,
+      "place": 347,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21079,
+      "staticID": [
+        22840
+      ]
+    },
+    {
+      "place": 348,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 21821,
+      "staticID": [
+        9144
+      ]
+    },
+    {
+      "place": 349,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 22883,
+      "staticID": [
+        4389,
+        2075
+      ]
+    },
+    {
+      "place": 350,
+      "category": "E",
+      "prize": "20 000 SM Coins",
+      "ticketId": 3730,
+      "staticID": [
+        14831,
+        2184
+      ]
+    },
+    {
+      "place": 351,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 22263,
+      "staticID": [
+        12432
+      ]
+    },
+    {
+      "place": 352,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 13028,
+      "staticID": [
+        18924,
+        13622
+      ]
+    },
+    {
+      "place": 353,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 20,
+      "staticID": [
+        20803
+      ]
+    },
+    {
+      "place": 354,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 23838,
+      "staticID": [
+        24646,
+        24448,
+        24490
+      ]
+    },
+    {
+      "place": 355,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4607,
+      "staticID": [
+        6214
+      ]
+    },
+    {
+      "place": 356,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 5365,
+      "staticID": [
+        10571,
+        10824
+      ]
+    },
+    {
+      "place": 357,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 6869,
+      "staticID": [
+        6936
+      ]
+    },
+    {
+      "place": 358,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21873,
+      "staticID": [
+        10321
+      ]
+    },
+    {
+      "place": 359,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 11754,
+      "staticID": [
+        21721
+      ]
+    },
+    {
+      "place": 360,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 3451,
+      "staticID": [
+        22108,
+        22040,
+        21627
+      ]
+    },
+    {
+      "place": 361,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21528,
+      "staticID": [
+        23229
+      ]
+    },
+    {
+      "place": 362,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 6966,
+      "staticID": [
+        22491
+      ]
+    },
+    {
+      "place": 363,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21495,
+      "staticID": [
+        872
+      ]
+    },
+    {
+      "place": 364,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 114,
+      "staticID": [
+        15929
+      ]
+    },
+    {
+      "place": 365,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 20553,
+      "staticID": [
+        1127,
+        22557,
+        2721
+      ]
+    },
+    {
+      "place": 366,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18560,
+      "staticID": [
+        21715,
+        21468,
+        20455
+      ]
+    },
+    {
+      "place": 367,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 9647,
+      "staticID": [
+        23488,
+        4005,
+        3958
+      ]
+    },
+    {
+      "place": 368,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 3580,
+      "staticID": [
+        20711
+      ]
+    },
+    {
+      "place": 369,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 16063,
+      "staticID": [
+        17645,
+        17488,
+        7160
+      ]
+    },
+    {
+      "place": 370,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 10170,
+      "staticID": [
+        22472
+      ]
+    },
+    {
+      "place": 371,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 22155,
+      "staticID": [
+        24119
+      ]
+    },
+    {
+      "place": 372,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4815,
+      "staticID": [
+        883,
+        21210,
+        884
+      ]
+    },
+    {
+      "place": 373,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 1295,
+      "staticID": [
+        10944
+      ]
+    },
+    {
+      "place": 374,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 22451,
+      "staticID": [
+        24272
+      ]
+    },
+    {
+      "place": 375,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 20438,
+      "staticID": [
+        15473
+      ]
+    },
+    {
+      "place": 376,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18140,
+      "staticID": [
+        24168,
+        8445
+      ]
+    },
+    {
+      "place": 377,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 23640,
+      "staticID": [
+        18514,
+        17232
+      ]
+    },
+    {
+      "place": 378,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18710,
+      "staticID": [
+        10759
+      ]
+    },
+    {
+      "place": 379,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 16350,
+      "staticID": [
+        6174,
+        6859,
+        8156
+      ]
+    },
+    {
+      "place": 380,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 998,
+      "staticID": [
+        20271
+      ]
+    },
+    {
+      "place": 381,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 23508,
+      "staticID": [
+        8257,
+        84,
+        13147
+      ]
+    },
+    {
+      "place": 382,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 14278,
+      "staticID": [
+        21603,
+        23344,
+        20143
+      ]
+    },
+    {
+      "place": 383,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4110,
+      "staticID": [
+        18444,
+        21890,
+        23352
+      ]
+    },
+    {
+      "place": 384,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 23575,
+      "staticID": [
+        23320
+      ]
+    },
+    {
+      "place": 385,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 5213,
+      "staticID": [
+        21839
+      ]
+    },
+    {
+      "place": 386,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 5478,
+      "staticID": [
+        6816
+      ]
+    },
+    {
+      "place": 387,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 2869,
+      "staticID": [
+        1944,
+        7181
+      ]
+    },
+    {
+      "place": 388,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 15204,
+      "staticID": [
+        10676
+      ]
+    },
+    {
+      "place": 389,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 15449,
+      "staticID": [
+        2079,
+        4199,
+        1234
+      ]
+    },
+    {
+      "place": 390,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 7376,
+      "staticID": [
+        21311
+      ]
+    },
+    {
+      "place": 391,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 12026,
+      "staticID": [
+        3366
+      ]
+    },
+    {
+      "place": 392,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 12641,
+      "staticID": [
+        75
+      ]
+    },
+    {
+      "place": 393,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18739,
+      "staticID": [
+        14950,
+        14166
+      ]
+    },
+    {
+      "place": 394,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 19672,
+      "staticID": [
+        20930,
+        19400,
+        19174
+      ]
+    },
+    {
+      "place": 395,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 9792,
+      "staticID": [
+        15564
+      ]
+    },
+    {
+      "place": 396,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18543,
+      "staticID": [
+        25048,
+        11940
+      ]
+    },
+    {
+      "place": 397,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 18200,
+      "staticID": [
+        13458,
+        10536
+      ]
+    },
+    {
+      "place": 398,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 6767,
+      "staticID": [
+        11338,
+        11418,
+        10195
+      ]
+    },
+    {
+      "place": 399,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4889,
+      "staticID": [
+        12740,
+        14390,
+        9755
+      ]
+    },
+    {
+      "place": 400,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 10614,
+      "staticID": [
+        18157
+      ]
+    },
+    {
+      "place": 401,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4922,
+      "staticID": [
+        14750
+      ]
+    },
+    {
+      "place": 402,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 12864,
+      "staticID": [
+        18719
+      ]
+    },
+    {
+      "place": 403,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 19403,
+      "staticID": [
+        2705,
+        3998,
+        1634
+      ]
+    },
+    {
+      "place": 404,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 11297,
+      "staticID": [
+        4895,
+        24174
+      ]
+    },
+    {
+      "place": 405,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 17663,
+      "staticID": [
+        24178,
+        8765,
+        23533
+      ]
+    },
+    {
+      "place": 406,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 19542,
+      "staticID": [
+        15186
+      ]
+    },
+    {
+      "place": 407,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4444,
+      "staticID": [
+        13542
+      ]
+    },
+    {
+      "place": 408,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 8274,
+      "staticID": [
+        11333,
+        15078
+      ]
+    },
+    {
+      "place": 409,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21589,
+      "staticID": [
+        21228
+      ]
+    },
+    {
+      "place": 410,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 14786,
+      "staticID": [
+        8261,
+        15678,
+        6660
+      ]
+    },
+    {
+      "place": 411,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4349,
+      "staticID": [
+        17559,
+        13939
+      ]
+    },
+    {
+      "place": 412,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 6781,
+      "staticID": [
+        1950,
+        3201
+      ]
+    },
+    {
+      "place": 413,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 11159,
+      "staticID": [
+        13751,
+        13683,
+        12341
+      ]
+    },
+    {
+      "place": 414,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 23713,
+      "staticID": [
+        5168,
+        4718,
+        3666
+      ]
+    },
+    {
+      "place": 415,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 362,
+      "staticID": [
+        10436,
+        9723,
+        10444
+      ]
+    },
+    {
+      "place": 416,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 5807,
+      "staticID": [
+        14748,
+        18703
+      ]
+    },
+    {
+      "place": 417,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 22401,
+      "staticID": [
+        23497,
+        23317
+      ]
+    },
+    {
+      "place": 418,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 22076,
+      "staticID": [
+        21320,
+        21163
+      ]
+    },
+    {
+      "place": 419,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 11150,
+      "staticID": [
+        21677,
+        20914
+      ]
+    },
+    {
+      "place": 420,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21309,
+      "staticID": [
+        15095,
+        1984,
+        1546
+      ]
+    },
+    {
+      "place": 421,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 4317,
+      "staticID": [
+        21076,
+        19277
+      ]
+    },
+    {
+      "place": 422,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 13673,
+      "staticID": [
+        23294,
+        22695
+      ]
+    },
+    {
+      "place": 423,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 21235,
+      "staticID": [
+        23121,
+        23103
+      ]
+    },
+    {
+      "place": 424,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 16968,
+      "staticID": [
+        8124,
+        3871
+      ]
+    },
+    {
+      "place": 425,
+      "category": "E",
+      "prize": "15 000 SM Coins",
+      "ticketId": 6501,
+      "staticID": [
+        21723,
+        23795,
+        24506
+      ]
+    },
+    {
+      "place": 426,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9110,
+      "staticID": [
+        23628,
+        20671
+      ]
+    },
+    {
+      "place": 427,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 6069,
+      "staticID": [
+        21404
+      ]
+    },
+    {
+      "place": 428,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 6912,
+      "staticID": [
+        21945
+      ]
+    },
+    {
+      "place": 429,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 19580,
+      "staticID": [
+        23161
+      ]
+    },
+    {
+      "place": 430,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 13275,
+      "staticID": [
+        22604
+      ]
+    },
+    {
+      "place": 431,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 3769,
+      "staticID": [
+        17848,
+        17826
+      ]
+    },
+    {
+      "place": 432,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 16682,
+      "staticID": [
+        17214
+      ]
+    },
+    {
+      "place": 433,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 14358,
+      "staticID": [
+        23434,
+        22016
+      ]
+    },
+    {
+      "place": 434,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 809,
+      "staticID": [
+        16235
+      ]
+    },
+    {
+      "place": 435,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 17964,
+      "staticID": [
+        6930,
+        24604
+      ]
+    },
+    {
+      "place": 436,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 17016,
+      "staticID": [
+        4398,
+        2157
+      ]
+    },
+    {
+      "place": 437,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 15571,
+      "staticID": [
+        17483,
+        8954
+      ]
+    },
+    {
+      "place": 438,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 7286,
+      "staticID": [
+        211
+      ]
+    },
+    {
+      "place": 439,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 15053,
+      "staticID": [
+        22686
+      ]
+    },
+    {
+      "place": 440,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 4094,
+      "staticID": [
+        22172,
+        22110,
+        1112
+      ]
+    },
+    {
+      "place": 441,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 8345,
+      "staticID": [
+        13281,
+        23496,
+        5812
+      ]
+    },
+    {
+      "place": 442,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 10870,
+      "staticID": [
+        22585
+      ]
+    },
+    {
+      "place": 443,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 4846,
+      "staticID": [
+        23218,
+        22190,
+        21020
+      ]
+    },
+    {
+      "place": 444,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9997,
+      "staticID": [
+        6774
+      ]
+    },
+    {
+      "place": 445,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 21437,
+      "staticID": [
+        15729
+      ]
+    },
+    {
+      "place": 446,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 14101,
+      "staticID": [
+        23886,
+        23268
+      ]
+    },
+    {
+      "place": 447,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9620,
+      "staticID": [
+        17304,
+        23061
+      ]
+    },
+    {
+      "place": 448,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 10836,
+      "staticID": [
+        21104
+      ]
+    },
+    {
+      "place": 449,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 2511,
+      "staticID": [
+        12079,
+        20210
+      ]
+    },
+    {
+      "place": 450,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 20432,
+      "staticID": [
+        19932
+      ]
+    },
+    {
+      "place": 451,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 10589,
+      "staticID": [
+        14761,
+        14689,
+        13783
+      ]
+    },
+    {
+      "place": 452,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 3387,
+      "staticID": [
+        7863,
+        6739,
+        21285
+      ]
+    },
+    {
+      "place": 453,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 12770,
+      "staticID": [
+        15188,
+        13163
+      ]
+    },
+    {
+      "place": 454,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9292,
+      "staticID": [
+        8285
+      ]
+    },
+    {
+      "place": 455,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 991,
+      "staticID": [
+        9076
+      ]
+    },
+    {
+      "place": 456,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 2944,
+      "staticID": [
+        12751,
+        10248,
+        8657
+      ]
+    },
+    {
+      "place": 457,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 11199,
+      "staticID": [
+        23028
+      ]
+    },
+    {
+      "place": 458,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 18362,
+      "staticID": [
+        15485
+      ]
+    },
+    {
+      "place": 459,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 17976,
+      "staticID": [
+        13195,
+        13211,
+        13210
+      ]
+    },
+    {
+      "place": 460,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 5320,
+      "staticID": [
+        16248,
+        12216,
+        18370
+      ]
+    },
+    {
+      "place": 461,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 20040,
+      "staticID": [
+        726,
+        7819
+      ]
+    },
+    {
+      "place": 462,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 935,
+      "staticID": [
+        21889,
+        18568,
+        23353
+      ]
+    },
+    {
+      "place": 463,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 11484,
+      "staticID": [
+        1494
+      ]
+    },
+    {
+      "place": 464,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 13450,
+      "staticID": [
+        23403,
+        23092,
+        23191
+      ]
+    },
+    {
+      "place": 465,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 13694,
+      "staticID": [
+        21631,
+        8750
+      ]
+    },
+    {
+      "place": 466,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 4957,
+      "staticID": [
+        18592,
+        8515
+      ]
+    },
+    {
+      "place": 467,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 17878,
+      "staticID": [
+        13338
+      ]
+    },
+    {
+      "place": 468,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 3490,
       "staticID": [
         13782,
-        15448,
-        15419
+        15419,
+        15448
+      ]
+    },
+    {
+      "place": 469,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 12993,
+      "staticID": [
+        24862,
+        5908
+      ]
+    },
+    {
+      "place": 470,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 8271,
+      "staticID": [
+        21991,
+        23508
+      ]
+    },
+    {
+      "place": 471,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 6905,
+      "staticID": [
+        613,
+        748,
+        1749
+      ]
+    },
+    {
+      "place": 472,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9537,
+      "staticID": [
+        19496,
+        11564
+      ]
+    },
+    {
+      "place": 473,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 12796,
+      "staticID": [
+        17446,
+        12856
+      ]
+    },
+    {
+      "place": 474,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 18924,
+      "staticID": [
+        12171,
+        11216,
+        10767
+      ]
+    },
+    {
+      "place": 475,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 250,
+      "staticID": [
+        17001,
+        12511,
+        17935
+      ]
+    },
+    {
+      "place": 476,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 10501,
+      "staticID": [
+        23460,
+        1156
+      ]
+    },
+    {
+      "place": 477,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 23495,
+      "staticID": [
+        7425
+      ]
+    },
+    {
+      "place": 478,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 15144,
+      "staticID": [
+        23274
+      ]
+    },
+    {
+      "place": 479,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 11106,
+      "staticID": [
+        22998,
+        12327
+      ]
+    },
+    {
+      "place": 480,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 14401,
+      "staticID": [
+        4352,
+        3706,
+        2719
+      ]
+    },
+    {
+      "place": 481,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 20476,
+      "staticID": [
+        23572,
+        17026
+      ]
+    },
+    {
+      "place": 482,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 10760,
+      "staticID": [
+        22049,
+        21561,
+        16234
+      ]
+    },
+    {
+      "place": 483,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 21809,
+      "staticID": [
+        6529,
+        6805,
+        5696
+      ]
+    },
+    {
+      "place": 484,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 512,
+      "staticID": [
+        11017,
+        9244
+      ]
+    },
+    {
+      "place": 485,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 23032,
+      "staticID": [
+        23754,
+        24004
+      ]
+    },
+    {
+      "place": 486,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 19129,
+      "staticID": [
+        23821
+      ]
+    },
+    {
+      "place": 487,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 11122,
+      "staticID": [
+        19120,
+        12424,
+        8988
+      ]
+    },
+    {
+      "place": 488,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 9816,
+      "staticID": [
+        21989,
+        24090,
+        23482
+      ]
+    },
+    {
+      "place": 489,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 4803,
+      "staticID": [
+        21348,
+        24739
+      ]
+    },
+    {
+      "place": 490,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 602,
+      "staticID": [
+        21339,
+        19060
+      ]
+    },
+    {
+      "place": 491,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 2545,
+      "staticID": [
+        22113,
+        21970,
+        1251
+      ]
+    },
+    {
+      "place": 492,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 18500,
+      "staticID": [
+        23792,
+        24370
+      ]
+    },
+    {
+      "place": 493,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 20478,
+      "staticID": [
+        22098,
+        21389
+      ]
+    },
+    {
+      "place": 494,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 2991,
+      "staticID": [
+        17374
+      ]
+    },
+    {
+      "place": 495,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 20700,
+      "staticID": [
+        3734,
+        24491
+      ]
+    },
+    {
+      "place": 496,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 5269,
+      "staticID": [
+        10765,
+        10116
+      ]
+    },
+    {
+      "place": 497,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 7686,
+      "staticID": [
+        6656
+      ]
+    },
+    {
+      "place": 498,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 11146,
+      "staticID": [
+        9506,
+        7770
+      ]
+    },
+    {
+      "place": 499,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 400,
+      "staticID": [
+        20315,
+        17709
+      ]
+    },
+    {
+      "place": 500,
+      "category": "E",
+      "prize": "10 000 SM Coins",
+      "ticketId": 22257,
+      "staticID": [
+        24488,
+        3820
       ]
     }
   ]
