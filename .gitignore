@@ -5,3 +5,5 @@ tickets.xlsx
 tickets_export.xlsx
 __pycache__/
 export_excel.py
+give_prizes_state.json
+give_prizes_state.json.tmp
