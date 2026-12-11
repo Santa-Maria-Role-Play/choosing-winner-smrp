@@ -69,3 +69,23 @@ python index.py --no-tg-check --seed 42 --out winners.json
 - `telegramID` — telegram id пользователя
 - `staticID` — список `character id` (все персонажи данного `userId`)
 
+## Выдача призов (`give_prizes.py`)
+
+Скрипт читает `winners.json` и выдаёт игровые призы через API сервера.
+
+- Категория D: машина в хранилище аккаунта, цена 0 (продать за SM Coins из хранилища нельзя). `Übermacht M5 G90` выдаётся моделью `5series`, `Truffade Chiron` — моделью `chiron`.
+- Категория E: SM Coins на аккаунт.
+- Категории A–C: физические призы, скрипт их не отправляет.
+- Если у победителя несколько `staticID`, берётся наименьший: и хранилище, и коины общие на аккаунт.
+- Уже выданные билеты пишутся в `give_prizes_state.json`. Повторный запуск их пропускает.
+
+API держит общий счётчик: больше 10 запросов подряд — ответ `Try again...`, счётчик падает на 1 каждые 2 секунды. Отклонённый запрос тоже увеличивает счётчик, поэтому скрипт ждёт между запросами и после отказа не шлёт следующий сразу.
+
+Нужны `GAME_API_URL` и `GAME_API_KEY` (тот же ключ, что `API_KEY` сервера). Эндпоинт машины — `POST /player/give/vehicleStorage`.
+
+```powershell
+python give_prizes.py --check
+python give_prizes.py
+python give_prizes.py --apply
+```
+
